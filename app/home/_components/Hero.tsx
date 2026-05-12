@@ -20,7 +20,7 @@ export default function Hero() {
       <div className="absolute inset-0 hidden lg:block" />
 
       {/* 📦 Content */}
-      <div className="relative z-10 w-full md:mx-auto flex min-h-[60vh] lg:min-h-[calc(100vh-84px)] max-w-[1680px] flex-col justify-end px-5 py-12 sm:px-10 sm:py-16 lg:px-16 xl:px-24">
+      <div className="relative z-10 w-full md:mx-auto flex min-h-[60vh] lg:min-h-[calc(100vh-84px)] max-w-[1680px] flex-col justify-end px-10">
 
         <div className="max-w-3xl text-black">
 
