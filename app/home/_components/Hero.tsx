@@ -7,7 +7,7 @@ export default function Hero() {
       {/* 🎥 Video */}
       <div className="w-full lg:absolute lg:inset-0">
         <video
-          className="h-[40vh] w-full object-cover lg:h-full"
+          className="h-[30vh] md:h-[30vh]  w-full object-cover lg:h-full"
           src="/videos/reference.mp4"
           autoPlay
           muted
@@ -20,7 +20,7 @@ export default function Hero() {
       <div className="absolute inset-0 hidden lg:block" />
 
       {/* 📦 Content */}
-      <div className="relative z-10 w-full md:mx-auto flex min-h-[60vh] lg:min-h-[calc(100vh-84px)] max-w-[1680px] flex-col justify-end px-10">
+      <div className="relative z-10 w-full md:mx-auto flex min-h-[60vh] lg:min-h-[calc(100vh-84px)] max-w-[1680px] flex-col justify-end px-10 pb-5">
 
         <div className="max-w-3xl text-black">
 
